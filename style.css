@@ -25,8 +25,7 @@ header {
 }
 
 .logo-expresso {
-    width: 10;
-    height: 10;
+    height: 60px;
 }
 
 /* Navegação das abas */
@@ -63,6 +62,7 @@ header {
     box-shadow: var(--box-shadow);
     transition: var(--transition);
     margin-bottom: 1.5rem;
+    cursor: default;
 }
 
 .card:hover {
